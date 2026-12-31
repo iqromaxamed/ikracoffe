@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5EBDD;
+    color: #24140E;
+  }
+
+  body {
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #B87942;
+    color: #FFFFFF;
+  }
+}
+
+@layer components {
+  .container-luxury {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-caramel px-7 py-3.5 text-sm font-semibold tracking-wide text-white shadow-lg shadow-caramel/25 transition-all duration-300 hover:bg-caramel-dark hover:-translate-y-0.5 hover:shadow-xl hover:shadow-caramel/30 active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-caramel focus-visible:ring-offset-2;
+  }
+
+  .btn-secondary-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-cream/35 bg-white/5 px-7 py-3.5 text-sm font-semibold tracking-wide text-cream backdrop-blur-sm transition-all duration-300 hover:border-caramel hover:bg-caramel/15 hover:text-white hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream;
+  }
+
+  .btn-secondary-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-coffee/25 bg-transparent px-7 py-3.5 text-sm font-semibold tracking-wide text-espresso transition-all duration-300 hover:border-espresso hover:bg-espresso hover:text-cream hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-espresso;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.22em] text-caramel;
+  }
+
+  .section-heading {
+    @apply font-serif text-3xl font-semibold leading-tight tracking-tight text-espresso sm:text-4xl lg:text-5xl;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F5EBDD;
+}
+::-webkit-scrollbar-thumb {
+  background: #B87942;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3B2418;
+}
